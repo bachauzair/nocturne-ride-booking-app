@@ -1,0 +1,5 @@
+{
+  "name": "Nocturne charcoal",
+  "description": "Custom raster tile color matrix for OpenStreetMap. Not Google Maps style syntax.",
+  "matrix": [-0.14,-0.28,-0.04,0,139,-0.13,-0.27,-0.04,0,143,-0.11,-0.25,-0.04,0,145,0,0,0,1,0]
+}
